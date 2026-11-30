@@ -94,6 +94,10 @@ export const forms: Link[] = [
 	{ label: 'Signal Forms', url: '/signal-forms' },
 ];
 
+export const aiElements: (Link & { description: string })[] = [
+	{ label: 'Reasoning', url: '/reasoning', new: true, description: "The agent's thinking as it streams." },
+];
+
 export const utilities: Link[] = [
 	{ label: 'Scroll Fade', url: '/scroll-fade' },
 	{ label: 'Shimmer', url: '/shimmer' },
@@ -108,6 +112,11 @@ export const sidenavItems: NavItem[] = [
 			{ label: 'Changelog', url: '/changelog' },
 			{ label: 'About & Credits', url: '/about' },
 		],
+	},
+	{
+		label: 'AI Elements',
+		url: '/ai-elements',
+		links: [{ label: 'Introduction', url: '/', exact: true }, ...aiElements],
 	},
 	{
 		label: 'UI',
